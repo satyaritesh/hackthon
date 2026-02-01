@@ -1,0 +1,16 @@
+Testing with Key: AIzaS...
+
+----------------
+Testing model: gemini-1.5-flash
+❌ FAILED. Status: 404 - Not Found
+Error data: {"error":{"code":404,"message":"models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","status":"NOT_FOUND"}}
+
+----------------
+Testing model: gemini-pro
+❌ FAILED. Status: 404 - Not Found
+Error data: {"error":{"code":404,"message":"models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","status":"NOT_FOUND"}}
+
+----------------
+Testing model: gemini-1.0-pro
+❌ FAILED. Status: 404 - Not Found
+Error data: {"error":{"code":404,"message":"models/gemini-1.0-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.","status":"NOT_FOUND"}}
