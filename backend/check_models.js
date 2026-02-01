@@ -1,6 +1,8 @@
 const axios = require('axios');
 
-const API_KEY = 'AIzaSyCXayyuqRtrx_IYdqg886DOE-2ydv0bVYE'; // Hardcoded for debugging
+require('dotenv').config({ path: './.env' });
+
+const API_KEY = process.env.GEMINI_API_KEY;
 
 async function check() {
     console.log('Starting model check...');

@@ -2,7 +2,7 @@ const axios = require('axios');
 const fs = require('fs');
 require('dotenv').config({ path: './.env' });
 
-const API_KEY = process.env.GEMINI_API_KEY || 'AIzaSyCXayyuqRtrx_IYdqg886DOE-2ydv0bVYE';
+const API_KEY = process.env.GEMINI_API_KEY;
 const OUT_FILE = 'c:\\Users\\rites\\OneDrive\\Documents\\hackthon\\backend\\rest_test_output.txt';
 
 async function testGeneric() {
